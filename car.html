@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Car Racing Kits</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{margin:0;font-family:Arial;background:#111;color:white;}
+
+/* NAVBAR */
+.navbar{background:black !important;padding:15px 20px;}
+.navbar-brand{color:#ffcc00 !important;font-size:22px;font-weight:bold;}
+.nav-link{color:white !important;font-weight:bold;margin-left:15px;}
+
+/* SEARCH */
+.searchbar{text-align:center;padding:15px;}
+.searchbar input{
+  width:90%;padding:14px;font-size:16px;border-radius:6px;border:none;
+}
+
+/* PRODUCTS */
+.products{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;width:90%;margin:20px auto;
+}
+.product{
+  background:black;border:2px solid gold;
+  border-radius:10px;padding:15px;text-align:center;
+}
+.product img{
+  width:100%;height:200px;object-fit:cover;border-radius:8px;
+}
+
+button{
+  width:100%;padding:14px;margin-top:8px;
+  font-size:16px;font-weight:bold;border:none;cursor:pointer;
+}
+.cart{background:#ffcc00;}
+.buy{background:#00ffcc;}
+.wish{background:hotpink;color:white;}
+
+/* MOBILE ONLY */
+@media(max-width:768px){
+  .products{grid-template-columns:1fr;width:95%;}
+  .nav-link{
+    margin-left:0;
+    padding:10px 0;
+    text-align:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-md navbar-dark">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="#">Car Racing Kits</a>
+
+    <!-- Hamburger -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#carNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse" id="carNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="wishlist.html">Wishlist ❤️</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart 🛒</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- SEARCH -->
+<div class="searchbar">
+  <input id="searchInput" placeholder="Search car kits..." onkeyup="searchProducts()">
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+
+  <div class="product">
+    <img src="Astron Matrin Racing Suits.jpeg">
+    <h3 class="product-name">Racing Suit</h3>
+    <p>₹45,000</p>
+    <button class="cart" onclick="addToCart('Racing Suit',45000)">Add to Cart</button>
+    <button class="buy" onclick="buyNow('Racing Suit',45000)">Buy Now</button>
+    <button class="wish" onclick="addToWishlist('Racing Suit',45000)">❤️ Wishlist</button>
+  </div>
+
+  <div class="product">
+    <img src="Bell GP.3 Racing Helmet.jpeg">
+    <h3 class="product-name">Racing Helmet</h3>
+    <p>₹25,000</p>
+    <button class="cart" onclick="addToCart('Racing Helmet',25000)">Add to Cart</button>
+    <button class="buy" onclick="buyNow('Racing Helmet',25000)">Buy Now</button>
+    <button class="wish" onclick="addToWishlist('Racing Helmet',25000)">❤️ Wishlist</button>
+  </div>
+
+  <div class="product">
+    <img src="Sparco Racing Gloves.jpeg">
+    <h3 class="product-name">Racing Gloves</h3>
+    <p>₹8,000</p>
+    <button class="cart" onclick="addToCart('Racing Gloves',8000)">Add to Cart</button>
+    <button class="buy" onclick="buyNow('Racing Gloves',8000)">Buy Now</button>
+    <button class="wish" onclick="addToWishlist('Racing Gloves',8000)">❤️ Wishlist</button>
+  </div>
+
+  <div class="product">
+    <img src="aston martin shoe.jpeg">
+    <h3 class="product-name">Racing Shoes</h3>
+    <p>₹12,000</p>
+    <button class="cart" onclick="addToCart('Racing Shoes',12000)">Add to Cart</button>
+    <button class="buy" onclick="buyNow('Racing Shoes',12000)">Buy Now</button>
+    <button class="wish" onclick="addToWishlist('Racing Shoes',12000)">❤️ Wishlist</button>
+  </div>
+
+  <div class="product">
+    <img src="OMP Racing Seats.png">
+    <h3 class="product-name">Racing Seat</h3>
+    <p>₹35,000</p>
+    <button class="cart" onclick="addToCart('Racing Seat',35000)">Add to Cart</button>
+    <button class="buy" onclick="buyNow('Racing Seat',35000)">Buy Now</button>
+    <button class="wish" onclick="addToWishlist('Racing Seat',35000)">❤️ Wishlist</button>
+  </div>
+
+  <div class="product">
+    <img src="car steering wheel.png">
+    <h3 class="product-name">Steering Wheel</h3>
+    <p>₹18,000</p>
+    <button class="cart" onclick="addToCart('Steering Wheel',18000)">Add to Cart</button>
+    <button class="buy" onclick="buyNow('Steering Wheel',18000)">Buy Now</button>
+    <button class="wish" onclick="addToWishlist('Steering Wheel',18000)">❤️ Wishlist</button>
+  </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function searchProducts(){
+  let input=document.getElementById("searchInput").value.toLowerCase();
+  document.querySelectorAll(".product").forEach(p=>{
+    let name=p.querySelector(".product-name").innerText.toLowerCase();
+    p.style.display=name.includes(input)?"block":"none";
+  });
+}
+function addToCart(p,pr){
+  let c=JSON.parse(localStorage.getItem("cart"))||[];
+  c.push({product:p,price:pr});
+  localStorage.setItem("cart",JSON.stringify(c));
+}
+function addToWishlist(p,pr){
+  let w=JSON.parse(localStorage.getItem("wishlist"))||[];
+  w.push({product:p,price:pr});
+  localStorage.setItem("wishlist",JSON.stringify(w));
+}
+function buyNow(p,pr){
+  localStorage.setItem("product",p);
+  localStorage.setItem("price",pr);
+  window.location.href="checkout.html";
+}
+</script>
+
+</body>
+</html>

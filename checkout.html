@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checkout - Dinesh Racing Kits</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body{
+      background:#111;
+      color:white;
+      font-family:Arial;
+    }
+    .checkout-box{
+      max-width:500px;
+      margin:40px auto;
+      background:black;
+      border:2px solid gold;
+      border-radius:10px;
+      padding:25px;
+    }
+    input,select{
+      margin-bottom:15px;
+      padding:12px;
+      width:100%;
+      border-radius:6px;
+      border:none;
+    }
+    button{
+      width:100%;
+      padding:14px;
+      font-size:16px;
+      font-weight:bold;
+      background:#ffcc00;
+      border:none;
+      cursor:pointer;
+    }
+    .error{
+      color:red;
+      text-align:center;
+      margin-bottom:10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="checkout-box">
+  <h3 class="text-center mb-3">Checkout</h3>
+
+  <p id="errorMsg" class="error"></p>
+
+  <form onsubmit="return validateCheckout()">
+
+    <input type="text" id="name" placeholder="Full Name" required>
+
+    <input type="text" id="address" placeholder="Delivery Address" required>
+
+    <input type="tel" id="phone" placeholder="Mobile Number" required>
+
+    <select id="payment" required>
+      <option value="">Select Payment Method</option>
+      <option>Card</option>
+      <option>UPI</option>
+      <option>Cash on Delivery</option>
+    </select>
+
+    <input type="text" id="card" placeholder="Card / UPI Number" required>
+
+    <button type="submit">Place Order</button>
+
+  </form>
+</div>
+
+<script>
+function validateCheckout(){
+  let name = document.getElementById("name").value.trim();
+  let address = document.getElementById("address").value.trim();
+  let phone = document.getElementById("phone").value.trim();
+  let payment = document.getElementById("payment").value.trim();
+  let card = document.getElementById("card").value.trim();
+
+  if(name=="" || address=="" || phone=="" || payment=="" || card==""){
+    document.getElementById("errorMsg").innerText =
+      "⚠️ Please fill all required details to place the order";
+    return false; // ❌ stop order
+  }
+
+  alert("✅ Order placed successfully!");
+  localStorage.clear();
+  window.location.href="index.html";
+  return false;
+}
+</script>
+
+</body>
+</html>

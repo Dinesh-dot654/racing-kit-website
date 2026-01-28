@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Dinesh Racing Kits</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body{
+      background:#111;
+      color:white;
+      font-family:Arial;
+      padding-top:70px;
+    }
+
+    .card{
+      background:black;
+      border:2px solid gold;
+      border-radius:12px;
+      overflow:hidden;
+    }
+
+    /* Top bar */
+    .topbar{
+      background:linear-gradient(90deg,#000,#111);
+      border-bottom:2px solid gold;
+    }
+
+    /* Hamburger menu */
+    .offcanvas{
+      background:#0b0b0b;
+      color:white;
+    }
+
+    .offcanvas-header{
+      background:linear-gradient(90deg,#ffcc00,#ff9900);
+      color:black;
+    }
+
+    .menu-list a{
+      display:block;
+      padding:15px 20px;
+      text-decoration:none;
+      color:white;
+      font-weight:bold;
+      border-bottom:1px solid #222;
+      transition:all 0.3s ease;
+    }
+
+    .menu-list a:hover{
+      background:#ffcc00;
+      color:black;
+      padding-left:30px;
+    }
+
+    .menu-icon{
+      margin-right:10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- 🔥 TOP NAVBAR -->
+<nav class="navbar topbar fixed-top px-3" style="z-index:1050;">
+  <button class="btn text-warning fs-3" data-bs-toggle="offcanvas" data-bs-target="#sideMenu">
+    ☰
+  </button>
+  <span class="navbar-brand ms-2 text-warning fw-bold">
+    Dinesh Racing Kits
+  </span>
+</nav>
+
+<!-- 🔥 HAMBURGER MENU -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="sideMenu">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title fw-bold">🔥 Racing Menu</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+
+  <div class="offcanvas-body p-0 menu-list">
+    <a href="index.html"><span class="menu-icon">🏠</span>Home</a>
+    <a href="car.html"><span class="menu-icon">🚗</span>Car Racing Kits</a>
+    <a href="bike.html"><span class="menu-icon">🏍</span>Bike Racing Kits</a>
+
+    <!-- 🔥 NEW LINKS -->
+    <a href="about.html"><span class="menu-icon">ℹ️</span>About Us</a>
+    <a href="contact.html"><span class="menu-icon">📞</span>Contact</a>
+
+    <a href="wishlist.html"><span class="menu-icon">❤️</span>Wishlist</a>
+    <a href="cart.html"><span class="menu-icon">🛒</span>Cart</a>
+  </div>
+</div>
+
+<!-- 🔥 MAIN CONTENT -->
+<div class="container my-5">
+  <div class="row g-4">
+
+    <!-- Car -->
+    <div class="col-md-6">
+      <div class="card">
+        <img src="racing proffesional kits.png" class="img-fluid">
+        <div class="p-3 text-center">
+          <h3>Car Racing Kits</h3>
+          <a href="car.html" class="btn btn-warning w-100">View Car Kits</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bike -->
+    <div class="col-md-6">
+      <div class="card">
+        <img src="bike racing kits proffesional.png" class="img-fluid">
+        <div class="p-3 text-center">
+          <h3>Bike Racing Kits</h3>
+          <a href="bike.html" class="btn btn-warning w-100">View Bike Kits</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
